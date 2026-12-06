@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bóng Đá TV Box</string>
+    <string name="tab_live">Đang diễn ra</string>
+    <string name="tab_upcoming">Sắp diễn ra</string>
+    <string name="tab_schedule">Lịch trình</string>
+    <string name="btn_refresh">Làm mới</string>
+    <string name="btn_domain">Nguồn Web</string>
+    <string name="status_loading">Đang tải danh sách trận đấu từ trang web...</string>
+    <string name="status_empty">Không tìm thấy trận đấu ở mục này. Hãy bấm Làm mới hoặc kiểm tra tên miền.</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_screen">#0B1120</color>
+    <color name="bg_header">#111827</color>
+    <color name="bg_card">#1E293B</color>
+    <color name="bg_card_focused">#26354D</color>
+    <color name="border_card_normal">#334155</color>
+    <color name="border_focus_gold">#FACC15</color>
+    <color name="accent_green">#10B981</color>
+    <color name="accent_live_red">#EF4444</color>
+    <color name="accent_upcoming_amber">#F59E0B</color>
+    <color name="accent_schedule_blue">#3B82F6</color>
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_league">#FBBF24</color>
+    <color name="logo_circle_bg">#0F172A</color>
+</resources>

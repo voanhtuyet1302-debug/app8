@@ -1,0 +1,3 @@
+-keep class com.bongdatv.box.model.** { *; }
+-dontwarn okhttp3.**
+-dontwarn org.jsoup.**
